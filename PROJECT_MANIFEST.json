@@ -1,0 +1,189 @@
+{
+  "total_files": 44,
+  "categories": {
+    "config": 6,
+    "source": 15,
+    "components": 8,
+    "database": 5,
+    "tests": 2,
+    "docs": 8
+  },
+  "files": [
+    {
+      "path": "package.json",
+      "size": 2119
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 946
+    },
+    {
+      "path": "next.config.js",
+      "size": 1344
+    },
+    {
+      "path": "tailwind.config.ts",
+      "size": 1637
+    },
+    {
+      "path": ".env.example",
+      "size": 897
+    },
+    {
+      "path": ".gitignore",
+      "size": 348
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "size": 649
+    },
+    {
+      "path": "src/app/page.tsx",
+      "size": 648
+    },
+    {
+      "path": "src/app/providers.tsx",
+      "size": 639
+    },
+    {
+      "path": "src/app/globals.css",
+      "size": 2300
+    },
+    {
+      "path": "src/app/dashboard/page.tsx",
+      "size": 1256
+    },
+    {
+      "path": "src/app/dashboard/layout.tsx",
+      "size": 667
+    },
+    {
+      "path": "src/app/auth/login/page.tsx",
+      "size": 744
+    },
+    {
+      "path": "src/app/api/chat/route.ts",
+      "size": 1430
+    },
+    {
+      "path": "src/lib/supabase/client.ts",
+      "size": 199
+    },
+    {
+      "path": "src/lib/supabase/server.ts",
+      "size": 258
+    },
+    {
+      "path": "src/lib/ai/orchestrator.ts",
+      "size": 3800
+    },
+    {
+      "path": "src/lib/ai/safety/agent-manager.ts",
+      "size": 1750
+    },
+    {
+      "path": "src/lib/ai/safety/input-sanitizer.ts",
+      "size": 1929
+    },
+    {
+      "path": "src/lib/ai/memory.ts",
+      "size": 3046
+    },
+    {
+      "path": "src/components/ui/button.tsx",
+      "size": 1903
+    },
+    {
+      "path": "src/components/ui/card.tsx",
+      "size": 1875
+    },
+    {
+      "path": "src/components/ui/logo.tsx",
+      "size": 727
+    },
+    {
+      "path": "src/components/ui/toaster.tsx",
+      "size": 758
+    },
+    {
+      "path": "src/components/dashboard/dashboard-header.tsx",
+      "size": 1091
+    },
+    {
+      "path": "src/components/dashboard/energy-tracker.tsx",
+      "size": 1989
+    },
+    {
+      "path": "src/components/jessica/jessica-chat.tsx",
+      "size": 3882
+    },
+    {
+      "path": "src/components/auth/login-form.tsx",
+      "size": 2109
+    },
+    {
+      "path": "src/lib/utils.ts",
+      "size": 165
+    },
+    {
+      "path": "src/hooks/use-toast.ts",
+      "size": 3792
+    },
+    {
+      "path": "src/types/database.ts",
+      "size": 4335
+    },
+    {
+      "path": "src/types/index.ts",
+      "size": 1230
+    },
+    {
+      "path": "supabase/config.toml",
+      "size": 1730
+    },
+    {
+      "path": "supabase/migrations/001_initial_schema.sql",
+      "size": 6178
+    },
+    {
+      "path": "supabase/migrations/002_row_level_security.sql",
+      "size": 2102
+    },
+    {
+      "path": "supabase/migrations/003_sessions_and_messages.sql",
+      "size": 1869
+    },
+    {
+      "path": "supabase/seed.sql",
+      "size": 3206
+    },
+    {
+      "path": "scripts/setup-dev.js",
+      "size": 1815
+    },
+    {
+      "path": "vitest.config.ts",
+      "size": 346
+    },
+    {
+      "path": "tests/setup.ts",
+      "size": 441
+    },
+    {
+      "path": "playwright.config.ts",
+      "size": 737
+    },
+    {
+      "path": ".eslintrc.json",
+      "size": 567
+    },
+    {
+      "path": ".prettierrc",
+      "size": 244
+    },
+    {
+      "path": "README.md",
+      "size": 4170
+    }
+  ]
+}

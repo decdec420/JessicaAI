@@ -1,0 +1,75 @@
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://localhost:3000"]
+jwt_expiry = 3600
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = false
+
+# The base URL of your website. Used as an allow-list for redirects and for constructing URLs used
+# in emails. If not specified, the first URL in additional_redirect_urls is used.
+site_url = "http://localhost:3000"
+# A list of *exact* URLs that auth providers are permitted to redirect to post authentication.
+additional_redirect_urls = ["https://localhost:3000"]
+
+[db]
+shadow_port = 54320
+major_version = 15
+
+[db.pooler]
+enabled = false
+port = 54329
+pool_mode = "transaction"
+default_pool_size = 20
+max_client_conn = 100
+
+[realtime]
+enabled = true
+ip_version = "IPv4"
+
+[studio]
+enabled = true
+port = 54323
+api_url = "http://localhost:54321"
+
+[inbound_smtp]
+enabled = false
+port = 54330
+host = "localhost"
+
+[storage]
+enabled = true
+file_size_limit = "50MiB"
+upload_timeout = "1m"
+
+[edge_functions]
+enabled = true
+runtime = "deno"
+inspector_port = 8083
+
+[analytics]
+enabled = true
+port = 54327
+vector_port = 54328
+# Setup BigQuery project to use backend analytics provider.
+# See: https://supabase.com/docs/guides/analytics#enabling-the-analytics-extension
+# gcp_project_id = "your-project"
+# gcp_project_number = "123456789"
+# gcp_jwt_path = "supabase/gcloud.json"
+
+[experimental]
+# Experimental features may be deprecated any time
+# Try not to rely on these in production
+websocket_max_active_connections = 500
+websocket_max_connections_per_ip = 10

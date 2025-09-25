@@ -1,0 +1,177 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem;
+
+    /* Jessica AI brand colors with full palette */
+    --jessica-primary: 250 100% 70%;
+    --jessica-primary-50: 250 100% 97%;
+    --jessica-primary-100: 250 100% 94%;
+    --jessica-primary-200: 250 100% 88%;
+    --jessica-primary-300: 250 100% 82%;
+    --jessica-primary-400: 250 100% 76%;
+    --jessica-primary-500: 250 100% 70%;
+    --jessica-primary-600: 250 100% 64%;
+    --jessica-primary-700: 250 100% 58%;
+    --jessica-primary-800: 250 100% 52%;
+    --jessica-primary-900: 250 100% 46%;
+
+    --jessica-secondary: 280 100% 85%;
+    --jessica-secondary-50: 280 100% 97%;
+    --jessica-secondary-100: 280 100% 94%;
+    --jessica-secondary-200: 280 100% 91%;
+    --jessica-secondary-300: 280 100% 88%;
+    --jessica-secondary-400: 280 100% 85%;
+    --jessica-secondary-500: 280 100% 82%;
+    --jessica-secondary-600: 280 100% 79%;
+    --jessica-secondary-700: 280 100% 76%;
+    --jessica-secondary-800: 280 100% 73%;
+    --jessica-secondary-900: 280 100% 70%;
+
+    --jessica-accent: 220 100% 80%;
+    --jessica-accent-50: 220 100% 97%;
+    --jessica-accent-100: 220 100% 94%;
+    --jessica-accent-200: 220 100% 91%;
+    --jessica-accent-300: 220 100% 88%;
+    --jessica-accent-400: 220 100% 85%;
+    --jessica-accent-500: 220 100% 82%;
+    --jessica-accent-600: 220 100% 80%;
+    --jessica-accent-700: 220 100% 77%;
+    --jessica-accent-800: 220 100% 74%;
+    --jessica-accent-900: 220 100% 71%;
+
+    /* Neurodivergent-friendly color system */
+    --nd-calm: 200 50% 80%;
+    --nd-calm-50: 200 50% 97%;
+    --nd-calm-100: 200 50% 94%;
+    --nd-calm-200: 200 50% 91%;
+    --nd-calm-300: 200 50% 88%;
+    --nd-calm-400: 200 50% 85%;
+    --nd-calm-500: 200 50% 82%;
+    --nd-calm-600: 200 50% 80%;
+    --nd-calm-700: 200 50% 77%;
+    --nd-calm-800: 200 50% 74%;
+    --nd-calm-900: 200 50% 71%;
+
+    --nd-focus: 260 60% 70%;
+    --nd-focus-50: 260 60% 97%;
+    --nd-focus-100: 260 60% 94%;
+    --nd-focus-200: 260 60% 91%;
+    --nd-focus-300: 260 60% 88%;
+    --nd-focus-400: 260 60% 85%;
+    --nd-focus-500: 260 60% 82%;
+    --nd-focus-600: 260 60% 79%;
+    --nd-focus-700: 260 60% 76%;
+    --nd-focus-800: 260 60% 73%;
+    --nd-focus-900: 260 60% 70%;
+
+    --nd-energy: 120 70% 60%;
+    --nd-energy-50: 120 70% 97%;
+    --nd-energy-100: 120 70% 94%;
+    --nd-energy-200: 120 70% 88%;
+    --nd-energy-300: 120 70% 82%;
+    --nd-energy-400: 120 70% 76%;
+    --nd-energy-500: 120 70% 70%;
+    --nd-energy-600: 120 70% 64%;
+    --nd-energy-700: 120 70% 58%;
+    --nd-energy-800: 120 70% 52%;
+    --nd-energy-900: 120 70% 46%;
+
+    --nd-hyperfocus: 300 80% 65%;
+    --nd-hyperfocus-50: 300 80% 97%;
+    --nd-hyperfocus-100: 300 80% 94%;
+    --nd-hyperfocus-200: 300 80% 88%;
+    --nd-hyperfocus-300: 300 80% 82%;
+    --nd-hyperfocus-400: 300 80% 76%;
+    --nd-hyperfocus-500: 300 80% 70%;
+    --nd-hyperfocus-600: 300 80% 65%;
+    --nd-hyperfocus-700: 300 80% 60%;
+    --nd-hyperfocus-800: 300 80% 55%;
+    --nd-hyperfocus-900: 300 80% 50%;
+
+    --nd-burnout: 15 30% 60%;
+    --nd-burnout-50: 15 30% 97%;
+    --nd-burnout-100: 15 30% 94%;
+    --nd-burnout-200: 15 30% 88%;
+    --nd-burnout-300: 15 30% 82%;
+    --nd-burnout-400: 15 30% 76%;
+    --nd-burnout-500: 15 30% 70%;
+    --nd-burnout-600: 15 30% 64%;
+    --nd-burnout-700: 15 30% 58%;
+    --nd-burnout-800: 15 30% 52%;
+    --nd-burnout-900: 15 30% 46%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* ND-friendly animations */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes jessica-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
