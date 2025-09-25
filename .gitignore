@@ -45,3 +45,26 @@ next-env.d.ts
 # secrets
 .env*
 .supabase/**/config
+# === Node/Next.js ===
+node_modules/
+.next/
+out/
+.vercel/
+.turbo/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# === Env / Secrets ===
+.env*
+.env.*.local
+
+# === Supabase (keep migrations, ignore local state) ===
+supabase/.temp/
+supabase/docker/
+# Keep config.toml if you want it versioned; otherwise ignore it:
+# supabase/config.toml
+
+# === Assets (optional) ===
+public/uploads/*
